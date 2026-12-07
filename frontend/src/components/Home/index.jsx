@@ -21,7 +21,8 @@ const Home = () => {
             changes all the time. Clothes have always been a marker of the era
             and we are in a revolution. Your fashion makes you been seen and
             heard that way you are. So, celebrate the seasons new and exciting
-            fashion in your own way.
+            fashion in your own way. 
+            --written by manthan dhote
           </p>
           <Link to="/products">
             <button type="button" className="shop-now-button">
